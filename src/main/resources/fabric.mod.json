@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "giveaway",
+  "version": "4.0.0",
+  "name": "Cory33op's Giveaways",
+  "environment": "client",
+  "entrypoints": { "client": ["giveaway.GiveawayClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
